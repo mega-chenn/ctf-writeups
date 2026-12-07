@@ -206,6 +206,10 @@ academy{F0uNd_s3cr3T_K3y_f0R_w3_<>}
 
 ---
 
+## 7. Remediation
+
+---
+
 ## References
 
 - https://medium.com/@CyberCracker27/sql-map1-picoctf-2026-write-up-d51eccd67d8f

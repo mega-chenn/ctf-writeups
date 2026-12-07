@@ -69,6 +69,11 @@ flag{redacted_or_example_format}
 
 ---
 
+
+## 7. Remediation  
+
+---
+
 ## References
 
 - Links to docs, writeups, or tools that helped along the way
